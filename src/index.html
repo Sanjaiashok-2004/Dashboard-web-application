@@ -1,0 +1,984 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- nav bar -->
+  <div class="container mx-auto mt-5">
+
+    <nav class="flex justify-between items-center ">
+      <div class=" flex items-center">
+        <div>
+          <svg fill="#4222e2" class="w-10 h-10" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+
+            <g id="SVGRepo_bgCarrier" stroke-width="0" />
+
+            <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" />
+
+            <g id="SVGRepo_iconCarrier">
+              <path
+                d="M128 209c-44.735 0-81-36.265-81-81s36.265-81 81-81 81 36.265 81 81-36.265 81-81 81zm22.53-141.14A64.379 64.379 0 0 0 128.5 64a64.352 64.352 0 0 0-22.917 4.19 1317.969 1317.969 0 0 0 21.079 22.104c.77.79 2.042.806 2.831.038 0 0 12.798-12.235 21.038-22.472zm0 121.635c-8.239-10.237-21.05-22.665-21.05-22.665a1.975 1.975 0 0 0-2.806.041s-10.22 10.605-21.09 22.294a64.352 64.352 0 0 0 22.916 4.19 64.379 64.379 0 0 0 22.03-3.86zM89.908 76.531s-26.02 17.694-26.02 51.538c0 33.845 26.02 53.465 26.02 53.465l38.09-39.787 38.376 38.29s27.389-21.385 27.389-52.066c0-30.682-27.739-51.678-27.739-51.678l-25.672 26.32 13.39 13.837 13.112-11.68s6.936 10.757 7.035 23.153c.098 12.396-6.653 24.904-6.653 24.904l-39.191-38.937-37.495 38.69s-7.684-11.61-7.65-25.002c.035-13.393 7.008-24.966 7.008-24.966l12.75 12.488 14.996-12.609-27.746-25.96z"
+                fill-rule="evenodd" />
+            </g>
+
+          </svg>
+        </div>
+        <div>DashPro</div>
+      </div>
+
+      <div class=" flex  items-center  px-4   md:space-x-23    border-1 border-gray-200 md:px-10 rounded-2xl">
+        <div>
+          <input type="text " placeholder="Search new report here">
+        </div>
+        <div>
+          <svg class="w-10 h-10" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"
+            xmlns:xlink="http://www.w3.org/1999/xlink">
+            <defs>
+              <path id="search-a"
+                d="M11.7099609,0.572509766 C9.46940104,1.29012044 7.99951172,3.05419922 7.30029297,5.86474609 C6.25146484,10.0805664 4.95166016,10.6181641 0.719970703,9.11865234 C2.23974609,11.9257813 5.32006836,13.0512695 7.30029297,13.0512695 C9.28051758,13.0512695 14.4091797,10.2941895 13.8215332,5.0534668 C13.3114421,3.52709961 12.6075846,2.03344727 11.7099609,0.572509766 Z" />
+              <path id="search-c"
+                d="M14.1791377,12.7701494 L19.7100661,18.3101411 C20.0966446,18.6967197 20.0966446,19.3234875 19.7100661,19.7100661 C19.3234875,20.0966446 18.6967197,20.0966446 18.3101411,19.7100661 L12.7803471,14.1712106 C11.4385246,15.2160226 9.75152329,15.8383427 7.91917136,15.8383427 C3.54553379,15.8383427 0,12.2928089 0,7.91917136 C0,3.54553379 3.54553379,0 7.91917136,0 C12.2928089,0 15.8383427,3.54553379 15.8383427,7.91917136 C15.8383427,9.74688445 15.2191696,11.4299819 14.1791377,12.7701494 Z M7.91917136,13.8585499 C11.1993995,13.8585499 13.8585499,11.1993995 13.8585499,7.91917136 C13.8585499,4.63894318 11.1993995,1.97979284 7.91917136,1.97979284 C4.63894318,1.97979284 1.97979284,4.63894318 1.97979284,7.91917136 C1.97979284,11.1993995 4.63894318,13.8585499 7.91917136,13.8585499 Z" />
+            </defs>
+            <g fill="none" fill-rule="evenodd" transform="translate(2 2)">
+              <g transform="translate(1 2)">
+                <mask id="search-b" fill="#ffffff">
+                  <use xlink:href="#search-a" />
+                </mask>
+                <use fill="#D8D8D8" xlink:href="#search-a" />
+                <g fill="#FFA0A0" mask="url(#search-b)">
+                  <rect width="24" height="24" transform="translate(-3 -4)" />
+                </g>
+              </g>
+              <mask id="search-d" fill="#ffffff">
+                <use xlink:href="#search-c" />
+              </mask>
+              <use fill="#000000" fill-rule="nonzero" xlink:href="#search-c" />
+              <g fill="#7600FF" mask="url(#search-d)">
+                <rect width="24" height="24" transform="translate(-2 -2)" />
+              </g>
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <div class="hidden   md:flex items-center ">
+        <div>
+          <p>Sanjay Ashok</p>
+          <p class="text-gray-400">Sanjay@gmail.com</p>
+        </div>
+        <div class="w-10 h-10   ">
+          <img src="assest/images.jpg" alt="" class="w-10 h-10 rounded-full">
+        </div>
+      </div>
+
+
+      <button class=" md:hidden mobile-icon">
+        <svg class="w-10 h-10 mr-3" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 6H20M4 12H20M4 18H20" stroke="#000000" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" />
+        </svg>
+      </button>
+    </nav>
+  </div>
+
+  <!-- main selection ////////////////////////////////////////////////////////////
+   //////////////////////////////////////////// -->
+  <!-- #8b53df -->
+
+ 
+
+
+
+
+  <div class=" container mx-auto flex mt-5  ">
+
+
+    <div class="  hidden  md: grow-1 h-200 rounded-2xl  md:block  ">
+      <div class="mt-8 ml-11">
+
+        <div>
+          <h1 class="text-2xl font-think text-gray-400  ">General</h1>
+        </div>
+
+        <!-- list -->
+        <div class="mt-4 ">
+          <ul class="space-y-5 ">
+            <li class="flex items-center gap-3">
+              <div>
+                <svg class="w-8 h-8" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg"
+                  xmlns:xlink="http://www.w3.org/1999/xlink" fill="#000000">
+
+                  <g id="SVGRepo_bgCarrier" stroke-width="0" />
+
+                  <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" />
+
+                  <g id="SVGRepo_iconCarrier">
+                    <title>Overview</title>
+                    <g id="Overview" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                      <rect id="Container" x="0" y="0" width="24" height="24"> </rect>
+                      <path
+                        d="M19,10.5714286 L19,18 C19,19.1045695 18.1045695,20 17,20 L6,20 C4.8954305,20 4,19.1045695 4,18 L4,7 C4,5.8954305 4.8954305,5 6,5 L13.4285714,5 L13.4285714,5"
+                        id="shape-1" stroke="#520dd4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        stroke-dasharray="0,0"> </path>
+                      <path
+                        d="M18,7 C18.5522847,7 19,6.55228475 19,6 C19,5.44771525 18.5522847,5 18,5 C17.4477153,5 17,5.44771525 17,6 C17,6.55228475 17.4477153,7 18,7 Z"
+                        id="shape-2" stroke="#520dd4" stroke-width="2" stroke-linecap="round" stroke-dasharray="0,0">
+                      </path>
+                      <path d="M8,15 L11,11 L13.000781,13 L16,9" id="shape-3" stroke="#520dd4" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0,0"> </path>
+                    </g>
+                  </g>
+
+                </svg>
+              </div>
+              <div class="text-indigo-600">My Overview</div>
+            </li>
+
+            <li class="flex items-center gap-3">
+              <div>
+                <svg class="w-8 h-8" fill="#000000" version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg"
+                  xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 925 925" xml:space="preserve">
+                  <g>
+                    <g>
+                      <path d="M352.9,53.4H441.6c33.601,0,61.601,24,68,55.7H560.2C553.4,49.7,502.8,3.4,441.6,3.4H352.9
+			c-61.2,0-111.8,46.3-118.601,105.7H284.9C291.3,77.3,319.3,53.4,352.9,53.4z" />
+                      <path
+                        d="M127.2,322.4c71.8,46.4,167.7,72,270.1,72c102.4,0,198.2-25.6,270.101-72C732,280.7,769.5,226.8,774.1,169.7
+			C756.8,148,730.2,134.1,700.2,134.1H561h-50H283.6h-50H94.4c-29.9,0-56.6,13.9-73.9,35.6C25.1,226.8,62.6,280.6,127.2,322.4z" />
+                      <path
+                        d="M363.1,461.1c0,15.601,12.7,28.3,28.301,28.3H403.1c15.601,0,28.301-12.699,28.301-28.3v-22.6H363.1V461.1L363.1,461.1z" />
+                      <path d="M94.4,617.201h419.5V553.5c0-7.699,3.1-15,8.6-20.4L618.2,439c5.399-5.3,12.6-8.2,20.1-8.2h156.2V243
+			c-4.2,8.6-9,17.1-14.5,25.5c-21.5,32.9-52.2,62.3-91,87.4c-60.3,39-135.8,64.4-217.6,74.1v8.399V461
+			c0,37.701-30.601,68.3-68.301,68.3H391.4c-37.7,0-68.301-30.6-68.301-68.3V438.4V430c-81.8-9.601-157.3-35.101-217.6-74.1
+			c-38.8-25.1-69.5-54.5-91-87.4C9,260.1,4.2,251.6,0,243v279.8C0,574.9,42.3,617.201,94.4,617.201z" />
+                      <g>
+                        <path
+                          d="M659.6,453.6c-13.399,0-26.5,5.5-36,15l-69.1,69.602c-9.5,9.6-14.7,22.199-14.7,35.699v43.301v12.5v12.5V870.9
+				c0,2.4,0.2,4.801,0.5,7.1c3.4,24.6,24.601,43.6,50.2,43.6h283.8c27.9,0,50.7-22.699,50.7-50.699V504.201
+				c0-24.5-17.4-44.901-40.5-49.601c-3.3-0.7-6.7-1-10.1-1h-54.9H807h-12.5H659.6L659.6,453.6z M819.5,503.6h54.8
+				c0.4,0,0.7,0.301,0.7,0.701V871c0,0.1,0,0.1,0,0.201c-0.1,0.299-0.3,0.5-0.6,0.5c0,0,0,0-0.101,0H590.5
+				c-0.4,0-0.7-0.301-0.7-0.701V642.201v-12.5v-12.5v-33h36.7c22.9,0,41.5-18.602,41.5-41.5V503.6h126.5H807H819.5L819.5,503.6z" />
+                        <path d="M750,617.301H641.1c-9.199,0-17.199,5-21.6,12.4c-2.2,3.699-3.4,7.898-3.4,12.5v0.1c0,13.799,11.2,25,25,25h182.7
+				c13.8,0,25-11.201,25-25c0-13.801-11.2-25-25-25h-50.7H750z" />
+                        <path d="M823.8,774.801H641.1c-13.8,0-25,11.199-25,25c0,13.799,11.2,25,25,25h182.7c13.8,0,25-11.201,25-25
+				C848.8,786,837.6,774.801,823.8,774.801z" />
+                        <path d="M823.8,696.1H641.1c-13.8,0-25,11.201-25,25c0,13.801,11.2,25,25,25h182.7c13.8,0,25-11.199,25-25
+				C848.8,707.301,837.6,696.1,823.8,696.1z" />
+                      </g>
+                    </g>
+                  </g>
+                </svg>
+              </div>
+              <div>Post Jobs</div>
+            </li>
+            <li class="flex items-center gap-3">
+              <div>
+                <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M21 8L19 20H5L3 8M21 8L15.5 12.5L12 7M21 8C21.8284 8 22.5 7.32843 22.5 6.5C22.5 5.67157 21.8284 5 21 5C20.1716 5 19.5 5.67157 19.5 6.5C19.5 7.32843 20.1716 8 21 8ZM12 7L8.5 12.5L3 8M12 7C12.8284 7 13.5 6.32843 13.5 5.5C13.5 4.67157 12.8284 4 12 4C11.1716 4 10.5 4.67157 10.5 5.5C10.5 6.32843 11.1716 7 12 7ZM3 8C3.82843 8 4.5 7.32843 4.5 6.5C4.5 5.67157 3.82843 5 3 5C2.17157 5 1.5 5.67157 1.5 6.5C1.5 7.32843 2.17157 8 3 8Z"
+                    stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>Special Rewards</div>
+            </li>
+            <li class="flex items-center gap-3">
+              <div>
+                <svg class=" w-8 h-8" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path fill-rule="evenodd" clip-rule="evenodd"
+                    d="M5 3C3.89543 3 3 3.89543 3 5V6.83772L1.49006 11.3675C1.10052 12.5362 1.8474 13.7393 3 13.963V20C3 21.1046 3.89543 22 5 22H9H10H14H15H19C20.1046 22 21 21.1046 21 20V13.963C22.1526 13.7393 22.8995 12.5362 22.5099 11.3675L21 6.83772V5C21 3.89543 20.1046 3 19 3H5ZM15 20H19V14H17.5H12H6.5H5V20H9V17C9 15.3431 10.3431 14 12 14C13.6569 14 15 15.3431 15 17V20ZM11 20H13V17C13 16.4477 12.5523 16 12 16C11.4477 16 11 16.4477 11 17V20ZM3.38743 12L4.72076 8H6.31954L5.65287 12H4H3.38743ZM7.68046 12L8.34713 8H11V12H7.68046ZM13 12V8H15.6529L16.3195 12H13ZM18.3471 12L17.6805 8H19.2792L20.6126 12H20H18.3471ZM19 5V6H16.5H12H7.5H5V5H19Z"
+                    fill="#000000" />
+                </svg>
+              </div>
+              <div>Manage Stores</div>
+            </li>
+
+
+          </ul>
+        </div>
+
+
+
+        <div class="mt-4">
+          <h1 class="font-thin  text-gray-400">OTHERS</h1>
+        </div>
+
+        <!-- list -->
+        <div class="mt-4 ">
+          <ul class="space-y-5  ">
+            <li class="flex items-center gap-3">
+              <div>
+                <svg fill="#000000" class="w-8 h-8 " viewBox="0 0 1920 1920" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M1807.059 1270.091c-68.668 48.452-188.725 116.556-343.906 158.57-18.861-102.55-92.725-187.37-196.066-219.106-91.708-28.235-185.11-48.339-279.53-61.666 71.944-60.762 121.638-145.807 135.982-243.162 21.91-.791 44.837-1.243 71.04-1.243 166.023.904 331.143 26.316 490.955 75.445 72.621 22.362 121.525 87.755 121.525 162.861v128.301Zm-451.765 338.824c-114.183 80.753-330.24 198.099-621.176 198.099-129.43 0-379.144-26.203-621.177-198.1v-128.752c0-74.993 49.017-140.499 121.75-162.861 162.41-49.694 330.354-74.88 499.427-74.88h8.47c166.588.79 331.821 26.09 491.407 75.106 72.509 22.249 121.3 87.642 121.3 162.635v128.753Zm-903.53-761.901V734.072c0-155.632 126.608-282.352 282.354-282.352 155.746 0 282.353 126.72 282.353 282.352v112.942c0 155.746-126.607 282.353-282.353 282.353S451.765 1002.76 451.765 847.014Zm734.118-734.118c75.22 0 146.146 29.478 199.567 82.899 53.309 53.421 82.786 124.235 82.786 199.454V508.19c0 155.746-126.607 282.353-282.353 282.353-19.651 0-38.4-2.598-56.47-6.438v-50.033c0-156.423-92.047-290.71-224.188-354.748 8.357-148.066 130.447-266.428 280.658-266.428Zm532.857 758.061c-91.37-28.01-184.546-48.226-279.755-61.666 86.174-72.508 142.192-179.802 142.192-301.1V395.248c0-105.374-41.11-204.65-115.877-279.304-74.767-74.767-173.93-115.99-279.417-115.99-200.696 0-365.138 151.002-390.211 345.148-20.217-3.275-40.433-6.325-61.553-6.325-217.977 0-395.294 177.43-395.294 395.294v112.942c0 121.298 56.018 228.593 142.305 301.214-94.305 13.214-188.16 33.092-279.529 61.1C81.092 1246.375 0 1355.249 0 1480.163v185.675l22.588 16.941c275.238 206.344 563.803 237.177 711.53 237.177 344.244 0 593.618-148.63 711.53-237.177l22.587-16.94v-120.51c205.214-50.597 355.652-146.032 429.177-201.373l22.588-16.941V1141.79c0-125.026-80.979-233.901-201.261-270.833Z"
+                    fill-rule="evenodd" />
+                </svg>
+
+              </div>
+              <div>
+                <h1>Admin Group</h1>
+              </div>
+            </li>
+            <li class="flex items-center gap-3">
+              <div>
+                <svg class="w-8 h-8 " viewBox="0 0 192 192" xmlns="http://www.w3.org/2000/svg" fill="none">
+                  <path fill="#000000"
+                    d="m80 38 4.243-4.243A6 6 0 0 0 80 32v6Zm16 16-4.243 4.243A6 6 0 0 0 96 60v-6Zm58 94H38v12h116v-12ZM28 138V54H16v84h12Zm10-94h42V32H38v12Zm37.757-1.757 16 16 8.486-8.486-16-16-8.486 8.486ZM164 70v68h12V70h-12ZM96 60h58V48H96v12Zm-58 88c-5.523 0-10-4.477-10-10H16c0 12.15 9.85 22 22 22v-12Zm116 12c12.15 0 22-9.85 22-22h-12c0 5.523-4.477 10-10 10v12Zm22-90c0-12.15-9.85-22-22-22v12c5.523 0 10 4.477 10 10h12ZM28 54c0-5.523 4.477-10 10-10V32c-12.15 0-22 9.85-22 22h12Z" />
+                </svg>
+
+              </div>
+              <div>
+                <h1>All Directories</h1>
+              </div>
+            </li>
+            <li class="flex items-center gap-3">
+              <div>
+                <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path opacity="0.34"
+                    d="M12 15C13.6569 15 15 13.6569 15 12C15 10.3431 13.6569 9 12 9C10.3431 9 9 10.3431 9 12C9 13.6569 10.3431 15 12 15Z"
+                    stroke="#292D32" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                  <path
+                    d="M2 12.8799V11.1199C2 10.0799 2.85 9.21994 3.9 9.21994C5.71 9.21994 6.45 7.93994 5.54 6.36994C5.02 5.46994 5.33 4.29994 6.24 3.77994L7.97 2.78994C8.76 2.31994 9.78 2.59994 10.25 3.38994L10.36 3.57994C11.26 5.14994 12.74 5.14994 13.65 3.57994L13.76 3.38994C14.23 2.59994 15.25 2.31994 16.04 2.78994L17.77 3.77994C18.68 4.29994 18.99 5.46994 18.47 6.36994C17.56 7.93994 18.3 9.21994 20.11 9.21994C21.15 9.21994 22.01 10.0699 22.01 11.1199V12.8799C22.01 13.9199 21.16 14.7799 20.11 14.7799C18.3 14.7799 17.56 16.0599 18.47 17.6299C18.99 18.5399 18.68 19.6999 17.77 20.2199L16.04 21.2099C15.25 21.6799 14.23 21.3999 13.76 20.6099L13.65 20.4199C12.75 18.8499 11.27 18.8499 10.36 20.4199L10.25 20.6099C9.78 21.3999 8.76 21.6799 7.97 21.2099L6.24 20.2199C5.33 19.6999 5.02 18.5299 5.54 17.6299C6.45 16.0599 5.71 14.7799 3.9 14.7799C2.85 14.7799 2 13.9199 2 12.8799Z"
+                    stroke="#292D32" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+
+              </div>
+              <div>
+                <h1>Settings</h1>
+              </div>
+            </li>
+
+          </ul>
+        </div>
+
+
+
+
+
+
+      </div>
+
+      <!-- seocnd -->
+      <div class=" mt-20 relative ">
+
+        <div class="bg-indigo-950 mx-auto h-60 w-50 rounded-2xl  flex ">
+
+          <div class="text-center transform translate-x-4   translate-y-15 ">
+            <h1 class="font-bold text-white ">Upgrade Pro</h1>
+            <p class="text-gray-200">install all rabust features</p>
+            <p class="text-gray-200">to grow your big Saas</p>
+            <div class="mt-5">
+              <button class="bg-indigo-600 px-12 py-2  text-white rounded-2xl">Buy Now</button>
+            </div>
+
+          </div>
+          <div class="bg-indigo-600 w-12  h-12 rounded-full  absolute  transform translate-x-7 -translate-y-5">
+            <svg class="" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="#ede8e8">
+
+              <g id="SVGRepo_bgCarrier" stroke-width="0" />
+
+              <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" />
+
+              <g id="SVGRepo_iconCarrier">
+                <path d="M22 22L2 22" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
+                <path d="M2 11L10.1259 4.49931C11.2216 3.62279 12.7784 3.62279 13.8741 4.49931L22 11" stroke="#ffffff"
+                  stroke-width="1.5" stroke-linecap="round" />
+                <path opacity="0.5" d="M15.5 5.5V3.5C15.5 3.22386 15.7239 3 16 3H18.5C18.7761 3 19 3.22386 19 3.5V8.5"
+                  stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
+                <path d="M4 22V9.5" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
+                <path d="M20 22V9.5" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
+                <path opacity="0.5"
+                  d="M15 22V17C15 15.5858 15 14.8787 14.5607 14.4393C14.1213 14 13.4142 14 12 14C10.5858 14 9.87868 14 9.43934 14.4393C9 14.8787 9 15.5858 9 17V22"
+                  stroke="#ffffff" stroke-width="1.5" />
+                <path opacity="0.5"
+                  d="M14 9.5C14 10.6046 13.1046 11.5 12 11.5C10.8954 11.5 10 10.6046 10 9.5C10 8.39543 10.8954 7.5 12 7.5C13.1046 7.5 14 8.39543 14 9.5Z"
+                  stroke="#ffffff" stroke-width="1.5" />
+              </g>
+
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- main block      ////////////////////////////////////////////////////////////
+     //////////////////////////////////////////////////////////////// -->
+    <div class="   h-570  border bg-gray-200   rounded-2xl  md:h-250 grow-23   ">
+
+      <div class="container space-y-1">
+
+        <div class=" px-10 h-40 justify-center ">
+          <!-- over -->
+          <div class="text-center md:flex justify-between mx-auto ">
+
+            <div class="mt-12">
+              <h1 class="text-2xl font-bold">My Overview </h1>
+              <p>lorem dolar reporting easier </p>
+            </div>
+            <div class="space-x-2 mt-12">
+              <button class="px-6 py-2 rounded-2xl bg-white font-medium ">Filter</button>
+              <button class="bg-indigo-600 px-6 py-2 rounded-2xl text-white font-medium">Export Data</button>
+            </div>
+
+          </div>
+          <!-- end over -->
+        </div>
+        <!-- step 1 completed -->
+
+
+        <!-- statistics -->
+        <div class=" h-120 md:h-64 ">
+          <h1 class=" text-center font-bold mt-3  md:font-medium text-2xl ml-8 mb-2">Statistics</h1>
+
+          <div class=" md:flex gap-8 px-8">
+
+            <div class="bg-white rounded-2xl   mx-auto px-10 md:w-1/4 h-47 md:px-3">
+
+              <div class="flex mt-8 justify-between   ">
+
+                <div class="bg-indigo-600 w-10 h-10 rounded-full  mt-8  md:mt-0 ">
+
+                  <svg class="w-7 h-7 mt-1 ml-1  " viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                    stroke="#ede8e8">
+
+                    <g id="SVGRepo_bgCarrier" stroke-width="0" />
+
+                    <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" />
+
+                    <g id="SVGRepo_iconCarrier">
+                      <path d="M22 22L2 22" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
+                      <path d="M2 11L10.1259 4.49931C11.2216 3.62279 12.7784 3.62279 13.8741 4.49931L22 11"
+                        stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
+                      <path opacity="0.5"
+                        d="M15.5 5.5V3.5C15.5 3.22386 15.7239 3 16 3H18.5C18.7761 3 19 3.22386 19 3.5V8.5"
+                        stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
+                      <path d="M4 22V9.5" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
+                      <path d="M20 22V9.5" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
+                      <path opacity="0.5"
+                        d="M15 22V17C15 15.5858 15 14.8787 14.5607 14.4393C14.1213 14 13.4142 14 12 14C10.5858 14 9.87868 14 9.43934 14.4393C9 14.8787 9 15.5858 9 17V22"
+                        stroke="#ffffff" stroke-width="1.5" />
+                      <path opacity="0.5"
+                        d="M14 9.5C14 10.6046 13.1046 11.5 12 11.5C10.8954 11.5 10 10.6046 10 9.5C10 8.39543 10.8954 7.5 12 7.5C13.1046 7.5 14 8.39543 14 9.5Z"
+                        stroke="#ffffff" stroke-width="1.5" />
+                    </g>
+
+                  </svg>
+                </div>
+
+
+
+                <div class="flex mt-8   md:mt-0 ">
+                  <div> <svg class="w-8 h-8" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg"
+                      xmlns:xlink="http://www.w3.org/1999/xlink" fill="#000000" transform="matrix(-1, 0, 0, 1, 0, 0)">
+
+                      <g id="SVGRepo_bgCarrier" stroke-width="0" />
+
+                      <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" />
+
+                      <g id="SVGRepo_iconCarrier">
+                        <title>Overview</title>
+                        <g id="Overview" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                          <rect id="Container" x="0" y="0" width="24" height="24"> </rect>
+                          <path
+                            d="M19,10.5714286 L19,18 C19,19.1045695 18.1045695,20 17,20 L6,20 C4.8954305,20 4,19.1045695 4,18 L4,7 C4,5.8954305 4.8954305,5 6,5 L13.4285714,5 L13.4285714,5"
+                            id="shape-1" stroke="#ca0011" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" stroke-dasharray="0,0"> </path>
+                          <path
+                            d="M18,7 C18.5522847,7 19,6.55228475 19,6 C19,5.44771525 18.5522847,5 18,5 C17.4477153,5 17,5.44771525 17,6 C17,6.55228475 17.4477153,7 18,7 Z"
+                            id="shape-2" stroke="#ca0011" stroke-width="2" stroke-linecap="round"
+                            stroke-dasharray="0,0">
+                          </path>
+                          <path d="M8,15 L11,11 L13.000781,13 L16,9" id="shape-3" stroke="#ca0011" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0,0"> </path>
+                        </g>
+                      </g>
+
+                    </svg></div>
+                  <h2>183%</h2>
+                </div>
+              </div>
+
+
+              <div class="mt-13  md:mt-7">
+                <h1 class="font-bold text-2xl">559,302</h1>
+                <h2 class="text-gray-300">Customer Reach</h2>
+              </div>
+
+            </div>
+            <div class="bg-white rounded-2xl  mx-auto px-10 md:w-1/4 h-47 md: px-3">
+
+
+              <div class="flex mt-8  justify-between  ">
+
+                <div class=" bg-indigo-600 w-10 h-10 rounded-full mt-8  md:mt-0 ">
+
+                  <svg class="w-7 h-7 mt-1 ml-1  " viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                    stroke="#ede8e8">
+
+                    <g id="SVGRepo_bgCarrier" stroke-width="0" />
+
+                    <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" />
+
+                    <g id="SVGRepo_iconCarrier">
+                      <path d="M22 22L2 22" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
+                      <path d="M2 11L10.1259 4.49931C11.2216 3.62279 12.7784 3.62279 13.8741 4.49931L22 11"
+                        stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
+                      <path opacity="0.5"
+                        d="M15.5 5.5V3.5C15.5 3.22386 15.7239 3 16 3H18.5C18.7761 3 19 3.22386 19 3.5V8.5"
+                        stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
+                      <path d="M4 22V9.5" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
+                      <path d="M20 22V9.5" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
+                      <path opacity="0.5"
+                        d="M15 22V17C15 15.5858 15 14.8787 14.5607 14.4393C14.1213 14 13.4142 14 12 14C10.5858 14 9.87868 14 9.43934 14.4393C9 14.8787 9 15.5858 9 17V22"
+                        stroke="#ffffff" stroke-width="1.5" />
+                      <path opacity="0.5"
+                        d="M14 9.5C14 10.6046 13.1046 11.5 12 11.5C10.8954 11.5 10 10.6046 10 9.5C10 8.39543 10.8954 7.5 12 7.5C13.1046 7.5 14 8.39543 14 9.5Z"
+                        stroke="#ffffff" stroke-width="1.5" />
+                    </g>
+
+                  </svg>
+                </div>
+
+
+
+                <div class="flex mt-8  md:mt-0 ">
+                  <div>
+                    <svg class="w-8 h-8" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg"
+                      xmlns:xlink="http://www.w3.org/1999/xlink" fill="#000000" transform="matrix(-1, 0, 0, -1, 0, 0)">
+
+                      <g id="SVGRepo_bgCarrier" stroke-width="0" />
+
+                      <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" />
+
+                      <g id="SVGRepo_iconCarrier">
+                        <title>Overview</title>
+                        <g id="Overview" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                          <rect id="Container" x="0" y="0" width="24" height="24"> </rect>
+                          <path
+                            d="M19,10.5714286 L19,18 C19,19.1045695 18.1045695,20 17,20 L6,20 C4.8954305,20 4,19.1045695 4,18 L4,7 C4,5.8954305 4.8954305,5 6,5 L13.4285714,5 L13.4285714,5"
+                            id="shape-1" stroke="#43a24f" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" stroke-dasharray="0,0"> </path>
+                          <path
+                            d="M18,7 C18.5522847,7 19,6.55228475 19,6 C19,5.44771525 18.5522847,5 18,5 C17.4477153,5 17,5.44771525 17,6 C17,6.55228475 17.4477153,7 18,7 Z"
+                            id="shape-2" stroke="#43a24f" stroke-width="2" stroke-linecap="round"
+                            stroke-dasharray="0,0"> </path>
+                          <path d="M8,15 L11,11 L13.000781,13 L16,9" id="shape-3" stroke="#43a24f" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0,0"> </path>
+                        </g>
+                      </g>
+
+                    </svg>
+
+                  </div>
+                  <h2>34%</h2>
+                </div>
+              </div>
+
+
+              <div class="mt-7">
+                <h1 class="font-bold text-2xl">$59,402,199</h1>
+                <h2 class="text-gray-300">Teachers Revenue</h2>
+              </div>
+
+            </div>
+            <div class="bg-white rounded-2xl  mx-auto px-10 md:w-1/4 h-47 md:px-3 ">
+
+              <div class="flex mt-8  justify-between  ">
+
+                <div class="bg-indigo-600 w-10 h-10 rounded-full mt-8  md:mt-0  ">
+
+                  <svg class="w-7 h-7 mt-1 ml-1  " viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                    stroke="#ede8e8">
+
+                    <g id="SVGRepo_bgCarrier" stroke-width="0" />
+
+                    <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" />
+
+                    <g id="SVGRepo_iconCarrier">
+                      <path d="M22 22L2 22" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
+                      <path d="M2 11L10.1259 4.49931C11.2216 3.62279 12.7784 3.62279 13.8741 4.49931L22 11"
+                        stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
+                      <path opacity="0.5"
+                        d="M15.5 5.5V3.5C15.5 3.22386 15.7239 3 16 3H18.5C18.7761 3 19 3.22386 19 3.5V8.5"
+                        stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
+                      <path d="M4 22V9.5" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
+                      <path d="M20 22V9.5" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
+                      <path opacity="0.5"
+                        d="M15 22V17C15 15.5858 15 14.8787 14.5607 14.4393C14.1213 14 13.4142 14 12 14C10.5858 14 9.87868 14 9.43934 14.4393C9 14.8787 9 15.5858 9 17V22"
+                        stroke="#ffffff" stroke-width="1.5" />
+                      <path opacity="0.5"
+                        d="M14 9.5C14 10.6046 13.1046 11.5 12 11.5C10.8954 11.5 10 10.6046 10 9.5C10 8.39543 10.8954 7.5 12 7.5C13.1046 7.5 14 8.39543 14 9.5Z"
+                        stroke="#ffffff" stroke-width="1.5" />
+                    </g>
+
+                  </svg>
+                </div>
+
+
+
+                <div class="flex mt-8  md:mt-0 ">
+                  <div> <svg class="w-8 h-8" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg"
+                      xmlns:xlink="http://www.w3.org/1999/xlink" fill="#000000" transform="matrix(-1, 0, 0, -1, 0, 0)">
+
+                      <g id="SVGRepo_bgCarrier" stroke-width="0" />
+
+                      <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" />
+
+                      <g id="SVGRepo_iconCarrier">
+                        <title>Overview</title>
+                        <g id="Overview" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                          <rect id="Container" x="0" y="0" width="24" height="24"> </rect>
+                          <path
+                            d="M19,10.5714286 L19,18 C19,19.1045695 18.1045695,20 17,20 L6,20 C4.8954305,20 4,19.1045695 4,18 L4,7 C4,5.8954305 4.8954305,5 6,5 L13.4285714,5 L13.4285714,5"
+                            id="shape-1" stroke="#43a24f" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" stroke-dasharray="0,0"> </path>
+                          <path
+                            d="M18,7 C18.5522847,7 19,6.55228475 19,6 C19,5.44771525 18.5522847,5 18,5 C17.4477153,5 17,5.44771525 17,6 C17,6.55228475 17.4477153,7 18,7 Z"
+                            id="shape-2" stroke="#43a24f" stroke-width="2" stroke-linecap="round"
+                            stroke-dasharray="0,0"> </path>
+                          <path d="M8,15 L11,11 L13.000781,13 L16,9" id="shape-3" stroke="#43a24f" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0,0"> </path>
+                        </g>
+                      </g>
+
+                    </svg></div>
+                  <h2>13%</h2>
+                </div>
+              </div>
+
+
+              <div class="mt-7">
+                <h1 class="font-bold text-2xl">189,391</h1>
+                <h2 class="text-gray-300">Product Purchased</h2>
+              </div>
+
+            </div>
+            <div class="bg-white rounded-2xl  mx-auto px-10 md:w-1/4 h-47 md:px-3 ">
+
+              <div class="flex mt-8  justify-between  ">
+
+                <div class="bg-indigo-600 w-10 h-10 rounded-full mt-8  md:mt-0  ">
+
+                  <svg class="w-7 h-7 mt-1 ml-1  " viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                    stroke="#ede8e8">
+
+                    <g id="SVGRepo_bgCarrier" stroke-width="0" />
+
+                    <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" />
+
+                    <g id="SVGRepo_iconCarrier">
+                      <path d="M22 22L2 22" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
+                      <path d="M2 11L10.1259 4.49931C11.2216 3.62279 12.7784 3.62279 13.8741 4.49931L22 11"
+                        stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
+                      <path opacity="0.5"
+                        d="M15.5 5.5V3.5C15.5 3.22386 15.7239 3 16 3H18.5C18.7761 3 19 3.22386 19 3.5V8.5"
+                        stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
+                      <path d="M4 22V9.5" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
+                      <path d="M20 22V9.5" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
+                      <path opacity="0.5"
+                        d="M15 22V17C15 15.5858 15 14.8787 14.5607 14.4393C14.1213 14 13.4142 14 12 14C10.5858 14 9.87868 14 9.43934 14.4393C9 14.8787 9 15.5858 9 17V22"
+                        stroke="#ffffff" stroke-width="1.5" />
+                      <path opacity="0.5"
+                        d="M14 9.5C14 10.6046 13.1046 11.5 12 11.5C10.8954 11.5 10 10.6046 10 9.5C10 8.39543 10.8954 7.5 12 7.5C13.1046 7.5 14 8.39543 14 9.5Z"
+                        stroke="#ffffff" stroke-width="1.5" />
+                    </g>
+
+                  </svg>
+                </div>
+
+
+
+                <div class="flex mt-8  md:mt-0 ">
+                  <div> <svg class="w-8 h-8" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg"
+                      xmlns:xlink="http://www.w3.org/1999/xlink" fill="#000000" transform="matrix(-1, 0, 0, 1, 0, 0)">
+
+                      <g id="SVGRepo_bgCarrier" stroke-width="0" />
+
+                      <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" />
+
+                      <g id="SVGRepo_iconCarrier">
+                        <title>Overview</title>
+                        <g id="Overview" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                          <rect id="Container" x="0" y="0" width="24" height="24"> </rect>
+                          <path
+                            d="M19,10.5714286 L19,18 C19,19.1045695 18.1045695,20 17,20 L6,20 C4.8954305,20 4,19.1045695 4,18 L4,7 C4,5.8954305 4.8954305,5 6,5 L13.4285714,5 L13.4285714,5"
+                            id="shape-1" stroke="#ca0011" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" stroke-dasharray="0,0"> </path>
+                          <path
+                            d="M18,7 C18.5522847,7 19,6.55228475 19,6 C19,5.44771525 18.5522847,5 18,5 C17.4477153,5 17,5.44771525 17,6 C17,6.55228475 17.4477153,7 18,7 Z"
+                            id="shape-2" stroke="#ca0011" stroke-width="2" stroke-linecap="round"
+                            stroke-dasharray="0,0">
+                          </path>
+                          <path d="M8,15 L11,11 L13.000781,13 L16,9" id="shape-3" stroke="#ca0011" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0,0"> </path>
+                        </g>
+                      </g>
+
+                    </svg></div>
+                  <h2>183%</h2>
+                </div>
+              </div>
+
+
+              <div class="mt-7">
+                <h1 class="font-bold text-2xl">45,291</h1>
+                <h2 class="text-gray-300">Product Categories</h2>
+              </div>
+
+            </div>
+
+
+          </div>
+          <!-- statistics end-->
+        </div>
+        <!-- step 2 completed -->
+
+        <div class="  md:bg-gr h-90 mt-130  md:mt-12   ">
+
+
+          <div class=" space-y-12 md:flex gap-2 mx-auto px-6  ">
+
+            <div class=" md:h-119  bg-white rounded-2xl  md:w-1/2 ">
+              <div>
+                <h1 class=" text-center font-bold  text-2xl  md:transform translate-x-10 -translate-y-8 ">Customers</h1>
+              </div>
+
+
+
+              <div class="mt-6">
+                <ul class=" space-y-5 md:mx-auto px-3">
+                  <li>
+                    <div class="flex justify-between items-center">
+                      <!-- img,brand -->
+                      <div class="flex gap-2">
+                        <div class="w-13 h-13 rounded-2xl bg-amber-200">
+                          <img src="assest/360_F_65772719_A1UV5kLi5nCEWI0BNLLiFaBPEkUbv5Fv.jpg" alt=""
+                            class="w-13 h-13 rounded-2xl">
+                        </div>
+
+                        <div>
+                          <h2 class="font-bold">Mamate imo</h2>
+                          <p class="text-gray-300">Since 2013</p>
+                        </div>
+                      </div>
+
+                      <!-- quality -->
+                      <div>
+                        <h2>1,382 trx</h2>
+                      </div>
+                      <!-- pricing -->
+                      <div>
+                        <h2>$250,392</h2>
+                      </div>
+                    </div>
+                  </li>
+
+                  <li>
+                    <div class="flex justify-between items-center">
+                      <!-- img,brand -->
+                      <div class="flex gap-2">
+                        <div class="w-13 h-13 rounded-2xl bg-amber-200">
+                          <img src="assest/360_F_65772719_A1UV5kLi5nCEWI0BNLLiFaBPEkUbv5Fv.jpg" alt=""
+                            class="w-13 h-13 rounded-2xl">
+                        </div>
+
+                        <div>
+                          <h2 class="font-bold">Mamate imo</h2>
+                          <p class="text-gray-300">Since 2013</p>
+                        </div>
+                      </div>
+
+                      <!-- quality -->
+                      <div>
+                        <h2>12,390 qty</h2>
+                      </div>
+                      <!-- pricing -->
+                      <div>
+                        <h2>$50,392</h2>
+                      </div>
+                    </div>
+                  </li>
+
+                  <li>
+                    <div class="flex justify-between items-center">
+                      <!-- img,brand -->
+                      <div class="flex gap-2">
+                        <div class="w-13 h-13 rounded-2xl bg-amber-200">
+                          <img src="assest/360_F_65772719_A1UV5kLi5nCEWI0BNLLiFaBPEkUbv5Fv.jpg" alt=""
+                            class="w-13 h-13 rounded-2xl">
+                        </div>
+
+                        <div>
+                          <h2 class="font-bold">Mamate imo</h2>
+                          <p class="text-gray-300">Since 2013</p>
+                        </div>
+                      </div>
+
+                      <!-- quality -->
+                      <div>
+                        <h2>12,390 qty</h2>
+                      </div>
+                      <!-- pricing -->
+                      <div>
+                        <h2>$50,392</h2>
+                      </div>
+                    </div>
+                  </li>
+                  <li>
+                    <div class="flex justify-between items-center">
+                      <!-- img,brand -->
+                      <div class="flex gap-2">
+                        <div class="w-13 h-13 rounded-2xl bg-amber-200">
+                          <img src="assest/360_F_65772719_A1UV5kLi5nCEWI0BNLLiFaBPEkUbv5Fv.jpg" alt=""
+                            class="w-13 h-13 rounded-2xl">
+                        </div>
+
+                        <div>
+                          <h2 class="font-bold">Mamate imo</h2>
+                          <p class="text-gray-300">Since 2013</p>
+                        </div>
+                      </div>
+
+                      <!-- quality -->
+                      <div>
+                        <h2>12,390 qty</h2>
+                      </div>
+                      <!-- pricing -->
+                      <div>
+                        <h2>$50,392</h2>
+                      </div>
+                    </div>
+                  </li>
+
+                  <li>
+                    <div class="flex justify-between items-center">
+                      <!-- img,brand -->
+                      <div class="flex gap-2">
+                        <div class="w-13 h-13 rounded-2xl bg-amber-200">
+                          <img src="assest/360_F_65772719_A1UV5kLi5nCEWI0BNLLiFaBPEkUbv5Fv.jpg" alt=""
+                            class="w-13 h-13 rounded-2xl">
+                        </div>
+
+                        <div>
+                          <h2 class="font-bold">Mamate imo</h2>
+                          <p class="text-gray-300">Since 2013</p>
+                        </div>
+                      </div>
+
+                      <!-- quality -->
+                      <div>
+                        <h2>12,390 qty</h2>
+                      </div>
+                      <!-- pricing -->
+                      <div>
+                        <h2>$50,392</h2>
+                      </div>
+                    </div>
+                  </li>
+
+                  <li>
+                    <div class="flex justify-between items-center">
+                      <!-- img,brand -->
+                      <div class="flex gap-2">
+                        <div class="w-13 h-13 rounded-2xl bg-amber-200">
+                          <img src="assest/360_F_65772719_A1UV5kLi5nCEWI0BNLLiFaBPEkUbv5Fv.jpg" alt=""
+                            class="w-13 h-13 rounded-2xl">
+                        </div>
+
+                        <div>
+                          <h2 class="font-bold">Mamate imo</h2>
+                          <p class="text-gray-300">Since 2013</p>
+                        </div>
+                      </div>
+
+                      <!-- quality -->
+                      <div>
+                        <h2>12,390 qty</h2>
+                      </div>
+                      <!-- pricing -->
+                      <div>
+                        <h2>$50,392</h2>
+                      </div>
+                    </div>
+                  </li>
+
+                </ul>
+
+              </div>
+            </div>
+            <!-- second part -->
+            <div class=" bg-white rounded-2xl   md:h-119  md:w-1/2    ">
+              <div>
+                <h1 class=" text-center text-2xl font-bold  md: transform translate-x-8  -translate-y-8  ">Product</h1>
+              </div>
+              <div class="mt-6">
+                <ul class=" space-y-5 md:mx-auto px-3  ">
+                  <li>
+                    <div class="flex justify-between items-center">
+                      <!-- img,brand -->
+                      <div class="flex gap-2">
+                        <div class="w-13 h-13 rounded-2xl bg-amber-200">
+                          <img src="assest/360_F_65772719_A1UV5kLi5nCEWI0BNLLiFaBPEkUbv5Fv.jpg" alt=""
+                            class="w-13 h-13 rounded-2xl">
+                        </div>
+
+                        <div>
+                          <h2 class="font-bold">Mamate imo</h2>
+                          <p class="text-gray-300">Since 2013</p>
+                        </div>
+                      </div>
+
+                      <!-- quality -->
+                      <div>
+                        <h2>12,390 qty</h2>
+                      </div>
+                      <!-- pricing -->
+                      <div>
+                        <h2>$50,392</h2>
+                      </div>
+                    </div>
+                  </li>
+                  <li>
+                    <div class="flex justify-between items-center">
+                      <!-- img,brand -->
+                      <div class="flex gap-2">
+                        <div class="w-13 h-13 rounded-2xl bg-amber-200">
+                          <img src="assest/360_F_65772719_A1UV5kLi5nCEWI0BNLLiFaBPEkUbv5Fv.jpg" alt=""
+                            class="w-13 h-13 rounded-2xl">
+                        </div>
+
+                        <div>
+                          <h2 class="font-bold">Mamate imo</h2>
+                          <p class="text-gray-300">Since 2013</p>
+                        </div>
+                      </div>
+
+                      <!-- quality -->
+                      <div>
+                        <h2>12,390 qty</h2>
+                      </div>
+                      <!-- pricing -->
+                      <div>
+                        <h2>$50,392</h2>
+                      </div>
+                    </div>
+                  </li>
+                  <li>
+                    <div class="flex justify-between items-center">
+                      <!-- img,brand -->
+                      <div class="flex gap-2">
+                        <div class="w-13 h-13 rounded-2xl bg-amber-200">
+                          <img src="assest/360_F_65772719_A1UV5kLi5nCEWI0BNLLiFaBPEkUbv5Fv.jpg" alt=""
+                            class="w-13 h-13 rounded-2xl">
+                        </div>
+
+                        <div>
+                          <h2 class="font-bold">Mamate imo</h2>
+                          <p class="text-gray-300">Since 2013</p>
+                        </div>
+                      </div>
+
+                      <!-- quality -->
+                      <div>
+                        <h2>12,390 qty</h2>
+                      </div>
+                      <!-- pricing -->
+                      <div>
+                        <h2>$50,392</h2>
+                      </div>
+                    </div>
+                  </li>
+                  <li>
+                    <div class="flex justify-between items-center">
+                      <!-- img,brand -->
+                      <div class="flex gap-2">
+                        <div class="w-13 h-13 rounded-2xl bg-amber-200">
+                          <img src="assest/360_F_65772719_A1UV5kLi5nCEWI0BNLLiFaBPEkUbv5Fv.jpg" alt=""
+                            class="w-13 h-13 rounded-2xl">
+                        </div>
+
+                        <div>
+                          <h2 class="font-bold">Mamate imo</h2>
+                          <p class="text-gray-300">Since 2013</p>
+                        </div>
+                      </div>
+
+                      <!-- quality -->
+                      <div>
+                        <h2>12,390 qty</h2>
+                      </div>
+                      <!-- pricing -->
+                      <div>
+                        <h2>$50,392</h2>
+                      </div>
+                    </div>
+                  </li>
+                  <li>
+                    <div class="flex justify-between items-center">
+                      <!-- img,brand -->
+                      <div class="flex gap-2">
+                        <div class="w-13 h-13 rounded-2xl bg-amber-200">
+                          <img src="assest/360_F_65772719_A1UV5kLi5nCEWI0BNLLiFaBPEkUbv5Fv.jpg" alt=""
+                            class="w-13 h-13 rounded-2xl">
+                        </div>
+
+                        <div>
+                          <h2 class="font-bold">Mamate imo</h2>
+                          <p class="text-gray-300">Since 2013</p>
+                        </div>
+                      </div>
+
+                      <!-- quality -->
+                      <div>
+                        <h2>12,390 qty</h2>
+                      </div>
+                      <!-- pricing -->
+                      <div>
+                        <h2>$50,392</h2>
+                      </div>
+                    </div>
+                  </li>
+                  <li>
+                    <div class="flex justify-between items-center">
+                      <!-- img,brand -->
+                      <div class="flex gap-2">
+                        <div class="w-13 h-13 rounded-2xl bg-amber-200">
+                          <img src="assest/360_F_65772719_A1UV5kLi5nCEWI0BNLLiFaBPEkUbv5Fv.jpg" alt=""
+                            class="w-13 h-13 rounded-2xl">
+                        </div>
+
+                        <div>
+                          <h2 class="font-bold">Mamate imo</h2>
+                          <p class="text-gray-300">Since 2013</p>
+                        </div>
+                      </div>
+
+                      <!-- quality -->
+                      <div>
+                        <h2>12,390 qty</h2>
+                      </div>
+                      <!-- pricing -->
+                      <div>
+                        <h2>$50,392</h2>
+                      </div>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <!-- end table -->
+          </div>
+        </div>
+
+
+
+</body>
+
+</html>
